@@ -1,0 +1,6 @@
+{
+  "name": "SUNU-MD Mini BOT Dashboard",
+  "description": "Interactive control panel, pairing code generator, deployment hub, and AI simulation sandbox for the SUNU-MD WhatsApp bot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
